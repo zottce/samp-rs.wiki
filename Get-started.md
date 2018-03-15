@@ -2,8 +2,8 @@
 To build an example plugin you need to do 8 simple steps!
 ## Install Rust compiler
 * [Download](https://www.rust-lang.org) `rustup` tool.
-* Install `i686-unknown-linux-gnu` toolchain. (Type in the terminal `rustup target add i686-unknown-linux-gnu`)
-* Install `i686-pc-windows-msvc` toolchain. (For Windows x86 plugin version).
+* Install `nightly-i686-unknown-linux-gnu` toolchain. (Type in the terminal `rustup install nightly-i686-unknown-linux-gnu`)
+* Install `nightly-i686-pc-windows-msvc` toolchain. (For Windows x86 plugin version).
 
 ## Start to code
 * Clone [an template plugin](https://github.com/zottce/samp-plugin-template). `git clone https://github.com/zottce/samp-plugin-template.git`
